@@ -14,8 +14,12 @@ Instrucciones reutilizables y genéricas para los bots del despacho. Sin convers
 8. [Revisión de Outlook de trabajo en navegador](skills/revisi-n-de-outlook-de-trabajo-en-navegador/SKILL.md) — siempre Outlook web en el navegador de la computadora de trabajo; nunca la aplicación de escritorio.
 9. [Artículo de 公众号 según modelo del despacho](skills/art-culo-de-seg-n-modelo-del-despacho/SKILL.md)
 10. [Fichas chinas — modelo original con mano](skills/fichas-chinas-modelo-original-con-mano/SKILL.md)
+11. [Guardar proceso aprobado como skill / regla de no hacer](skills/guardar-proceso-aprobado-como-skill/SKILL.md)
+12. [Video vertical estilo motion graphics 视频号](skills/video-vertical-estilo-motion-graphics/SKILL.md)
+13. [Formulario de contacto web con Web3Forms](skills/formulario-de-contacto-web-con-web3forms/SKILL.md)
 
 ## Changelog
 
+- 2026-11-20: nuevas «Guardar proceso aprobado como skill», «Video vertical estilo motion graphics 视频号» (rutas locales, logo y nombre de marca generalizados) y «Formulario de contacto web con Web3Forms». Mejoras: «Actualizar materiales de precios de servicios» y «Fichas chinas» (siempre con precio, orden fijo documentación / tiempo / precio); «Artículo de 公众号» (forma de redacción aprobada: apertura que responde al título, porqué y ejemplo, excepciones claras, dos pasadas de coherencia, sin números de artículo en el cuerpo).
 - 2026-11-13: nuevas «Artículo de 公众号 según modelo del despacho» y «Fichas chinas — modelo original con mano» (ruta local y nombre de marca generalizados; precios fuera de la receta). Mejora de «Actualizar materiales de precios de servicios»: imágenes y PDF escaneados se revisan a ojo/OCR o quedan como pendientes de verificación visual, con tabla dato/archivo/valor/estado.
 - 2026-11-07: export inicial de 8 skills (incluye Revisión de Outlook de trabajo en navegador).

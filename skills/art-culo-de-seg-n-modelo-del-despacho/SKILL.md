@@ -12,30 +12,37 @@ Antes de escribir, lee los modelos de estilo guardados por el usuario y el check
 Elige uno según el tema:
 1. **Lista de riesgos** (estilo «6个法律坑»): título con número + dolor + 「（中国人必看）」; secciones 一、二、三… cortas, una por riesgo.
 2. **Explicación de un trámite** (estilo «Aviso de Funcionamiento»): 前言 que nombra el término en español y chino; secciones 「什么是…？」「如何判断自己需不需要」「不办理会有什么后果」「办理难不难？建议尽早合规」.
-3. **Guía legal por pasos / serie**: título gancho + 「（中国人必看）」, secciones en preguntas, artículos de ley citados, tabla si hay cálculos, 下期预告 si es serie.
+3. **Guía legal por pasos / serie**: título gancho, secciones en preguntas, tabla si hay cálculos, 下期预告 si es serie.
+
+## Forma de redacción aprobada (obligatoria en todos)
+1. La apertura responde primero y de forma directa la pregunta del título; después anuncia los puntos que se explican.
+2. Explica el porqué de cada idea clave; no te limites a enumerar cifras o requisitos. Donde ayude, añade un 「举例」 sencillo con cifras redondas marcadas como ilustrativas (nunca datos legales inventados).
+3. Las excepciones se presentan claramente como excepciones (「只有…」「这是例外」), con sus condiciones y diciendo si son automáticas o no.
+4. Sin repetir la misma frase en varias partes y sin comparaciones que no aporten.
+5. El 总结 cubre a todos los destinatarios del artículo (p. ej. persona física y empresa) y repite la idea central.
+6. Antes de entregar, haz tú misma dos pasadas completas de coherencia (contradicciones, saltos lógicos, cifras del ejemplo que cuadren con las reglas) y autocorrige. No entregues un texto que solo enumera cifras.
 
 ## Forma de escribir
 - Chino simplificado, tono hablado y cercano a dueños de negocio y trabajadores chinos.
-- Apertura en frases cortas, una por línea: 「你以为…？」「其实都不是。」 y luego el riesgo real; 「今天这篇讲清楚——」; invita a leer hasta el final.
-- Párrafos de 1–2 líneas (el tipo 2 puede ser algo más largo).
-- Recursos del modelo, con moderación: 「问题是：」「重点提醒：」「轻则…重则…」「听起来很常见对吧？」, 👉 solo en frases clave.
-- Nombres de instituciones y figuras en español entre paréntesis: INM, SAT, IMSS, Tribunal Laboral, COFEPRIS, LFT, etc.
-- Firma y nombre público: los aprobados por el despacho en su guía de marca.
+- Párrafos cortos; recursos del modelo con moderación; 👉 solo en frases clave.
+- Nombres de instituciones y figuras en español entre paréntesis: INM, SAT, IMSS, RFC, IVA, ISR, etc.
+- Nombre público del despacho tal cual, sin sustituirlo.
+- Basado en la ley y fuentes oficiales, pero sin números de artículo en el cuerpo; las fuentes van solo en notas internas.
 
 ## Datos y cumplimiento
-- Cada cifra, plazo, artículo o requisito legal sale de una fuente oficial abierta y comprobada; sigue la skill «Guion de noticias con fuente oficial» para novedades. Al reescribir un texto aprobado, no cambies números, artículos, instituciones ni plazos: cambia solo estilo y estructura.
-- Quita lo exagerado del modelo: sin 「一定」「最」「保证」, sin promesas de resultado ni 移民, 一站式, 一条龙. Revisa con el checklist de palabras sensibles.
-- Sin precios salvo autorización expresa y precio vigente verificado.
-- Cierra con 免责声明 de información general, y el bloque de contacto aprobado (QR de WeChat del despacho y folleto con el teléfono oficial vigente). No inventes contactos.
+- Cada cifra, plazo o requisito legal sale de una fuente oficial abierta y comprobada; distingue iniciativa, publicación y vigencia. Al reescribir un texto aprobado no cambies números ni plazos sin verificar.
+- Sin 「一定」「最」「第一」「保证」「100%」, sin promesas de resultado ni enlaces externos. Revisa con el checklist de palabras sensibles.
+- Respeta la extensión mínima vigente que haya fijado el usuario (contando solo caracteres chinos del cuerpo).
+- Sin precios salvo que sea un material de servicio autorizado.
+- Cierra con 免责声明 de información general y el bloque de contacto aprobado. No inventes contactos.
 
 ## Entrega
-- Cabecera: título principal, 2 títulos alternativos, 摘要 de una línea, 搜索关键词, fecha prevista de publicación (hora CDMX) y serie si aplica.
-- 内部备注（发布前删除）: cambios de estilo frente al original, tabla de artículos citados y puntos por confirmar.
-- Guarda .md (y .docx si se pide) con fecha y sufijo 待审; no sobrescribas el original.
-- Es borrador: nunca publiques, programes ni envíes; espera la aprobación del usuario.
+- Carpeta nueva por versión (no sobrescribas ni borres la anterior): articulo.html, traducción completa al español natural, notas internas (cambios, conteo de caracteres, fuentes), portada, assets y vista previa en imagen.
+- Enseña al usuario la vista previa en foto y la traducción. Es borrador: nunca publiques, programes ni envíes sin su aprobación explícita para ese artículo.
 
 ## Comprobación
-- [ ] Tipo de artículo y estructura del modelo aplicados.
-- [ ] Datos legales con fuente oficial; números sin cambios si era reescritura.
-- [ ] Sin palabras sensibles ni promesas; disclaimer y contacto aprobado.
-- [ ] Guardado como 待审, nada publicado.
+- [ ] Apertura responde al título; porqué explicado; ejemplo si ayuda.
+- [ ] Excepciones claras; sin repeticiones; resumen para todos los destinatarios.
+- [ ] Dos pasadas de coherencia hechas.
+- [ ] Datos legales con fuente oficial; sin palabras sensibles; disclaimer y contacto aprobado.
+- [ ] Extensión mínima cumplida; guardado como versión nueva; nada publicado.
